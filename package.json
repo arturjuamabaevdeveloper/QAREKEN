@@ -1,0 +1,15 @@
+{
+  "name": "qareken-arena",
+  "version": "3.0.0",
+  "description": "QAREKEN — 3/4 oyınshılı onlayn hám oflayn arena oyını (Avtor: Artur Jumabaev)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
